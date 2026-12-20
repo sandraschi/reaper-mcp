@@ -103,3 +103,6 @@ mcpb/src/
 
 # Lua script library (user content, created at runtime by lua_save)
 data/
+
+# Local symlink to mcp-central-docs (absolute path; dangling in any clone, BUG-100)
+scripts/backup-repo.ps1
