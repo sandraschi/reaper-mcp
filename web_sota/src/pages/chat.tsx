@@ -237,7 +237,7 @@ function ChatMessage({
 export function Chat() {
   const [messages, setMessages] = useState<Msg[]>(() => loadHistory());
   const [input, setInput] = useState("");
-  const [model, setModel] = useState("llama3.2");
+  const [model, setModel] = useState("gemma4:12b");
   const [ollamaUp, setOllamaUp] = useState<boolean | null>(null);
   const [loading, setLoading] = useState(false);
   const [personalityId, setPersonalityId] = useState(loadPersonality);
